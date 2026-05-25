@@ -1,0 +1,27 @@
+{
+  "schemaVersion": 1,
+  "packageId": "ocr.ppocrv4.zh-en",
+  "version": "1.0.0",
+  "engine": "paddleocr-ppocrv4",
+  "minAppVersion": "0.4.0",
+  "assets": [
+    {
+      "name": "det.onnx",
+      "url": "https://github.com/poneding/flashot-assets/releases/download/ocr-ppocrv4-zh-en-v1.0.0/det.onnx",
+      "sha256": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "sizeBytes": 4700000
+    },
+    {
+      "name": "rec.onnx",
+      "url": "https://github.com/poneding/flashot-assets/releases/download/ocr-ppocrv4-zh-en-v1.0.0/rec.onnx",
+      "sha256": "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb",
+      "sizeBytes": 10300000
+    },
+    {
+      "name": "ppocr_keys_v1.txt",
+      "url": "https://github.com/poneding/flashot-assets/releases/download/ocr-ppocrv4-zh-en-v1.0.0/ppocr_keys_v1.txt",
+      "sha256": "cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc",
+      "sizeBytes": 30000
+    }
+  ]
+}

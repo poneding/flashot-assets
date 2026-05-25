@@ -1,0 +1,12 @@
+{
+  "name": "flashot-assets",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "test": "node --test test/*.test.mjs",
+    "prepare:ocr": "node scripts/prepare-ocr-package.mjs",
+    "build:index": "node scripts/build-index.mjs",
+    "validate": "npm test && node scripts/validate-dist.mjs"
+  }
+}

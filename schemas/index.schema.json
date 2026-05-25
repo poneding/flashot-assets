@@ -1,0 +1,24 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://github.com/poneding/flashot-assets/schemas/index.schema.json",
+  "type": "object",
+  "required": ["schemaVersion", "packages"],
+  "properties": {
+    "schemaVersion": { "const": 1 },
+    "packages": {
+      "type": "object",
+      "additionalProperties": {
+        "type": "object",
+        "required": ["latest", "engine", "minAppVersion", "manifestUrl"],
+        "properties": {
+          "latest": { "type": "string" },
+          "engine": { "type": "string" },
+          "minAppVersion": { "type": "string" },
+          "manifestUrl": { "type": "string", "format": "uri" }
+        },
+        "additionalProperties": false
+      }
+    }
+  },
+  "additionalProperties": false
+}

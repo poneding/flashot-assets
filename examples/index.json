@@ -1,0 +1,11 @@
+{
+  "schemaVersion": 1,
+  "packages": {
+    "ocr.ppocrv4.zh-en": {
+      "latest": "1.0.0",
+      "engine": "paddleocr-ppocrv4",
+      "minAppVersion": "0.4.0",
+      "manifestUrl": "https://github.com/poneding/flashot-assets/releases/download/ocr-ppocrv4-zh-en-v1.0.0/manifest.json"
+    }
+  }
+}
